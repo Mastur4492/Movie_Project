@@ -1,0 +1,162 @@
+.app {
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #000;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #333;
+  margin-bottom: 30px;
+}
+
+.navbar h1 {
+  margin: 0;
+  color: #fff;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-buttons button {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.nav-buttons button:hover {
+  background-color: #555;
+}
+
+.view-movies h2,
+.add-movie h2 {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .movies-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+
+.movie-card {
+  background-color: #111;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 280px;
+}
+
+.movie-card img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+  display: block;
+}
+
+.movie-card h3 {
+  margin: 0 0 10px 0;
+  color: #fff;
+}
+
+.movie-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.movie-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.movie-actions button {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.movie-actions button:first-child {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.movie-actions button:first-child:hover {
+  background-color: #e0a800;
+}
+
+.movie-actions button:hover {
+  background-color: #c82333;
+}
+
+.add-movie {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.add-movie form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-movie input,
+.add-movie textarea {
+  padding: 12px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background-color: #111;
+  color: #fff;
+  font-size: 16px;
+}
+
+.add-movie textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.add-movie button {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.add-movie button:hover {
+  background-color: #218838;
+}
